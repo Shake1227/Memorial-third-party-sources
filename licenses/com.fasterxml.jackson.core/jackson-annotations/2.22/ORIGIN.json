@@ -1,0 +1,27 @@
+{
+  "coordinate": "com.fasterxml.jackson.core:jackson-annotations:2.22",
+  "group": "com.fasterxml.jackson.core",
+  "artifact": "jackson-annotations",
+  "version": "2.22",
+  "license": "Apache-2.0",
+  "binaryUrl": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.22/jackson-annotations-2.22.jar",
+  "binarySha256": "21ddb598807d3a51a876704eb979d9296e1c6a6f47ab1826ff88c6d6a127a2d0",
+  "sourceUrl": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.22/jackson-annotations-2.22-sources.jar",
+  "pomUrl": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.22/jackson-annotations-2.22.pom",
+  "upstreamSourceUrl": "https://github.com/FasterXML/jackson-annotations/tree/jackson-annotations-2.22",
+  "sourceArchiveUrl": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.22/jackson-annotations-2.22-sources.jar",
+  "files": [
+    {
+      "path": "jar/META-INF/LICENSE",
+      "origin": "binary JAR entry",
+      "entry": "META-INF/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "jar/META-INF/NOTICE",
+      "origin": "binary JAR entry",
+      "entry": "META-INF/NOTICE",
+      "sha256": "612b14bc77c944ce229cbba0d14919162cfea8ed802cbf06a8e865e032d03201"
+    }
+  ]
+}

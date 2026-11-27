@@ -1,0 +1,21 @@
+{
+  "coordinate": "org.yaml:snakeyaml:2.2",
+  "group": "org.yaml",
+  "artifact": "snakeyaml",
+  "version": "2.2",
+  "license": "Apache-2.0",
+  "binaryUrl": "https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.2/snakeyaml-2.2.jar",
+  "binarySha256": "1467931448a0817696ae2805b7b8b20bfb082652bf9c4efaed528930dc49389b",
+  "sourceUrl": "https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.2/snakeyaml-2.2-sources.jar",
+  "pomUrl": "https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.2/snakeyaml-2.2.pom",
+  "upstreamSourceUrl": "https://bitbucket.org/snakeyaml/snakeyaml/src/snakeyaml-2.2/",
+  "sourceArchiveUrl": "https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.2/snakeyaml-2.2-sources.jar",
+  "files": [
+    {
+      "path": "upstream/LICENSE.txt",
+      "origin": "upstream original file",
+      "url": "https://api.bitbucket.org/2.0/repositories/snakeyaml/snakeyaml/src/snakeyaml-2.2/LICENSE.txt",
+      "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
+    }
+  ]
+}

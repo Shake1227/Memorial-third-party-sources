@@ -1,0 +1,37 @@
+{
+    "components": [
+        "com.fasterxml.jackson.core:jackson-annotations:2.22",
+        "com.fasterxml.jackson.core:jackson-core:2.22.0",
+        "com.fasterxml.jackson.core:jackson-databind:2.22.0",
+        "com.mysql:mysql-connector-j:9.5.0",
+        "com.neovisionaries:nv-websocket-client:2.14",
+        "com.squareup.okhttp3:okhttp-jvm:5.4.0",
+        "com.squareup.okio:okio-jvm:3.17.0",
+        "net.dv8tion:JDA:6.5.0",
+        "net.sf.trove4j:core:3.1.0",
+        "org.apache.commons:commons-collections4:4.5.0",
+        "org.jetbrains.kotlin:kotlin-stdlib:2.2.21",
+        "org.xerial:sqlite-jdbc:3.50.3.0",
+        "org.yaml:snakeyaml:2.2"
+    ],
+    "completeSources": [
+        {
+            "coordinate": "com.mysql:mysql-connector-j:9.5.0",
+            "file": "mysql-connector-j-9.5.0-complete-source.tar.gz",
+            "url": "https://codeload.github.com/mysql/mysql-connector-j/tar.gz/refs/tags/9.5.0",
+            "sha256": "e8aa295d9a870ad3aca18e450cd7ab61b68a1c3c5dcdbbf2e527835245c9b03c"
+        },
+        {
+            "coordinate": "net.sf.trove4j:core:3.1.0",
+            "file": "trove4j-3.1.0-upstream-complete-source.tar.gz",
+            "url": "https://bitbucket.org/trove4j/trove/get/3237c62b59245913a554ce1ed27c768aad7ac6ac.tar.gz",
+            "sha256": "8d8619a56c33e9a64f940eab985030b8bb870310e93b31bdab5073310901aa6e"
+        },
+        {
+            "coordinate": "com.squareup.okhttp3:okhttp-jvm:5.4.0",
+            "file": "okhttp-5.4.0-complete-source.zip",
+            "url": "https://codeload.github.com/square/okhttp/zip/refs/tags/parent-5.4.0",
+            "sha256": "eab1458d4b2f3b103dad6602a0505ec4e7da172036af03f2e1a7e47280ec2626"
+        }
+    ]
+}

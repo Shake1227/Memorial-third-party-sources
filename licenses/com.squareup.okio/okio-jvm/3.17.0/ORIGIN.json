@@ -1,0 +1,21 @@
+{
+  "coordinate": "com.squareup.okio:okio-jvm:3.17.0",
+  "group": "com.squareup.okio",
+  "artifact": "okio-jvm",
+  "version": "3.17.0",
+  "license": "Apache-2.0",
+  "binaryUrl": "https://repo.maven.apache.org/maven2/com/squareup/okio/okio-jvm/3.17.0/okio-jvm-3.17.0.jar",
+  "binarySha256": "3b13dcc3e1573047c2d507fc4f7fcb0bb0cbcd9d395da21d20e09406e2cd6a73",
+  "sourceUrl": "https://repo.maven.apache.org/maven2/com/squareup/okio/okio-jvm/3.17.0/okio-jvm-3.17.0-sources.jar",
+  "pomUrl": "https://repo.maven.apache.org/maven2/com/squareup/okio/okio-jvm/3.17.0/okio-jvm-3.17.0.pom",
+  "upstreamSourceUrl": "https://github.com/square/okio/tree/parent-3.17.0",
+  "sourceArchiveUrl": "https://repo.maven.apache.org/maven2/com/squareup/okio/okio-jvm/3.17.0/okio-jvm-3.17.0-sources.jar",
+  "files": [
+    {
+      "path": "upstream/LICENSE.txt",
+      "origin": "upstream original file",
+      "url": "https://raw.githubusercontent.com/square/okio/parent-3.17.0/LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  ]
+}

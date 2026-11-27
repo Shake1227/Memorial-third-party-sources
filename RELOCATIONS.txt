@@ -1,0 +1,17 @@
+Memorial 1.0.0: package relocation of the bundled libraries
+
+Only package names are changed, including class names written as strings.
+Module descriptors, multi-release entries, Maven metadata and signature files of the libraries are left out.
+
+Original package -> Package in the Memorial JAR
+com.fasterxml.jackson -> shake1227.memorial.shaded.jackson
+net.dv8tion.jda -> shake1227.memorial.shaded.jda
+gnu.trove -> shake1227.memorial.shaded.trove
+org.apache.commons.collections4 -> shake1227.memorial.shaded.collections4
+okhttp3 -> shake1227.memorial.shaded.okhttp3
+okio -> shake1227.memorial.shaded.okio
+kotlin -> shake1227.memorial.shaded.kotlin
+com.neovisionaries.ws -> shake1227.memorial.shaded.websocket
+org.yaml.snakeyaml -> shake1227.memorial.shaded.snakeyaml
+
+SQLite JDBC and MySQL Connector/J are included unchanged as nested JARs under memorial-libs/.

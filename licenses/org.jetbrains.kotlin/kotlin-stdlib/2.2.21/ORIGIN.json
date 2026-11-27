@@ -1,0 +1,63 @@
+{
+  "coordinate": "org.jetbrains.kotlin:kotlin-stdlib:2.2.21",
+  "group": "org.jetbrains.kotlin",
+  "artifact": "kotlin-stdlib",
+  "version": "2.2.21",
+  "license": "Apache-2.0; BSD-3-Clause; BSL-1.0",
+  "binaryUrl": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.2.21/kotlin-stdlib-2.2.21.jar",
+  "binarySha256": "6558a3d233da56a20934b32159f9db5f86ed5816ef098f78a2c223dc6abb79dd",
+  "sourceUrl": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.2.21/kotlin-stdlib-2.2.21-sources.jar",
+  "pomUrl": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.2.21/kotlin-stdlib-2.2.21.pom",
+  "upstreamSourceUrl": "https://github.com/JetBrains/kotlin/tree/v2.2.21",
+  "sourceArchiveUrl": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.2.21/kotlin-stdlib-2.2.21-sources.jar",
+  "files": [
+    {
+      "path": "upstream/license/LICENSE.txt",
+      "origin": "upstream original file",
+      "url": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.21/license/LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "upstream/license/COPYRIGHT.txt",
+      "origin": "upstream original file",
+      "url": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.21/license/COPYRIGHT.txt",
+      "sha256": "8f1a1700adb5490604c6094fb137bf73f6c28d3ee554b58f3ff8ef975a79672d"
+    },
+    {
+      "path": "upstream/license/NOTICE.txt",
+      "origin": "upstream original file",
+      "url": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.21/license/NOTICE.txt",
+      "sha256": "0b09a83d3ef7795c7dec65e815866597c066c53898f2852a76599b8f5552941a"
+    },
+    {
+      "path": "upstream/license/README.md",
+      "origin": "upstream original file",
+      "url": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.21/license/README.md",
+      "sha256": "840537e4de746f51866d71b2b0aa264d8c061e4654b4c7e217cea7f4e80be1cb"
+    },
+    {
+      "path": "upstream/license/third_party/gwt_license.txt",
+      "origin": "upstream original file",
+      "url": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.21/license/third_party/gwt_license.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "upstream/license/third_party/guava_license.txt",
+      "origin": "upstream original file",
+      "url": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.21/license/third_party/guava_license.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "upstream/license/third_party/threetenbp_license.txt",
+      "origin": "upstream original file",
+      "url": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.21/license/third_party/threetenbp_license.txt",
+      "sha256": "d1bc53b493a3ab387b42717ed5c4b1976a5048996f81154278100bff86d39331"
+    },
+    {
+      "path": "upstream/license/third_party/boost_LICENSE.txt",
+      "origin": "upstream original file",
+      "url": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.21/license/third_party/boost_LICENSE.txt",
+      "sha256": "8d8291caf1cee26d23acf3eb67c9f9a2d58f1c681b16a4fbe8cbfb9e3c0b5a9b"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "coordinate": "org.apache.commons:commons-collections4:4.5.0",
+  "group": "org.apache.commons",
+  "artifact": "commons-collections4",
+  "version": "4.5.0",
+  "license": "Apache-2.0",
+  "binaryUrl": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-collections4/4.5.0/commons-collections4-4.5.0.jar",
+  "binarySha256": "00f93263c267be201b8ae521b44a7137271b16688435340bf629db1bac0a5845",
+  "sourceUrl": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-collections4/4.5.0/commons-collections4-4.5.0-sources.jar",
+  "pomUrl": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-collections4/4.5.0/commons-collections4-4.5.0.pom",
+  "upstreamSourceUrl": "https://github.com/apache/commons-collections",
+  "sourceArchiveUrl": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-collections4/4.5.0/commons-collections4-4.5.0-sources.jar",
+  "files": [
+    {
+      "path": "jar/META-INF/LICENSE.txt",
+      "origin": "binary JAR entry",
+      "entry": "META-INF/LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "jar/META-INF/NOTICE.txt",
+      "origin": "binary JAR entry",
+      "entry": "META-INF/NOTICE.txt",
+      "sha256": "bdd8b7d5699e3720277bf2d2b521a2d7cf265815378b6c2e095cbc72d5b0e981"
+    }
+  ]
+}

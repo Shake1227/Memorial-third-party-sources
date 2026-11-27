@@ -1,0 +1,27 @@
+{
+  "coordinate": "com.fasterxml.jackson.core:jackson-databind:2.22.0",
+  "group": "com.fasterxml.jackson.core",
+  "artifact": "jackson-databind",
+  "version": "2.22.0",
+  "license": "Apache-2.0",
+  "binaryUrl": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.22.0/jackson-databind-2.22.0.jar",
+  "binarySha256": "3520a0351f294699e3e1b7a37c7a726afd81e1a89ae702ac7d47ff347fd2ecbf",
+  "sourceUrl": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.22.0/jackson-databind-2.22.0-sources.jar",
+  "pomUrl": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.22.0/jackson-databind-2.22.0.pom",
+  "upstreamSourceUrl": "https://github.com/FasterXML/jackson-databind/tree/jackson-databind-2.22.0",
+  "sourceArchiveUrl": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.22.0/jackson-databind-2.22.0-sources.jar",
+  "files": [
+    {
+      "path": "jar/META-INF/LICENSE",
+      "origin": "binary JAR entry",
+      "entry": "META-INF/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "jar/META-INF/NOTICE",
+      "origin": "binary JAR entry",
+      "entry": "META-INF/NOTICE",
+      "sha256": "612b14bc77c944ce229cbba0d14919162cfea8ed802cbf06a8e865e032d03201"
+    }
+  ]
+}

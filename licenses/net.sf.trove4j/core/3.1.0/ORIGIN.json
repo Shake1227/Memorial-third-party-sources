@@ -1,0 +1,35 @@
+{
+  "coordinate": "net.sf.trove4j:core:3.1.0",
+  "group": "net.sf.trove4j",
+  "artifact": "core",
+  "version": "3.1.0",
+  "license": "LGPL-2.1-or-later; CERN permissive notice",
+  "binaryUrl": "https://repo.maven.apache.org/maven2/net/sf/trove4j/core/3.1.0/core-3.1.0.jar",
+  "binarySha256": "e1fed4d718a86d27c5ebb427810550fa5c03260e350e41a85ef2c2db6eac0856",
+  "sourceUrl": "https://repo.maven.apache.org/maven2/net/sf/trove4j/core/3.1.0/core-3.1.0-sources.jar",
+  "pomUrl": "https://repo.maven.apache.org/maven2/net/sf/trove4j/core/3.1.0/core-3.1.0.pom",
+  "upstreamSourceUrl": "https://bitbucket.org/trove4j/trove/src/3237c62b59245913a554ce1ed27c768aad7ac6ac/",
+  "sourceArchiveUrl": "https://bitbucket.org/trove4j/trove/get/3237c62b59245913a554ce1ed27c768aad7ac6ac.tar.gz",
+  "files": [
+    {
+      "path": "upstream/LICENSE.txt",
+      "origin": "upstream original file",
+      "url": "https://api.bitbucket.org/2.0/repositories/trove4j/trove/src/3237c62b59245913a554ce1ed27c768aad7ac6ac/LICENSE.txt",
+      "sha256": "b6f9200ac8f1dc990e73c4942ea2b5ba0c5cd99aa257dcb766b4c7ff8b92dd99"
+    },
+    {
+      "path": "upstream/README-license.txt",
+      "origin": "upstream original file",
+      "url": "https://api.bitbucket.org/2.0/repositories/trove4j/trove/src/3237c62b59245913a554ce1ed27c768aad7ac6ac/README-license.txt",
+      "sha256": "37ff0ac95f1d46fdd0024dd9e505d873a92baa94c6e959d9e33cae716924cb9d"
+    },
+    {
+      "path": "upstream/AUTHORS.txt",
+      "origin": "upstream original file",
+      "url": "https://api.bitbucket.org/2.0/repositories/trove4j/trove/src/3237c62b59245913a554ce1ed27c768aad7ac6ac/AUTHORS.txt",
+      "sha256": "96aa091320e823a66c107ac90cc6de3068c43e12c2ab73e6052e13379578fb6d"
+    }
+  ],
+  "sourceCommit": "3237c62b59245913a554ce1ed27c768aad7ac6ac",
+  "sourceArchiveSha256": "8d8619a56c33e9a64f940eab985030b8bb870310e93b31bdab5073310901aa6e"
+}

@@ -1,0 +1,21 @@
+{
+  "coordinate": "com.neovisionaries:nv-websocket-client:2.14",
+  "group": "com.neovisionaries",
+  "artifact": "nv-websocket-client",
+  "version": "2.14",
+  "license": "Apache-2.0",
+  "binaryUrl": "https://repo.maven.apache.org/maven2/com/neovisionaries/nv-websocket-client/2.14/nv-websocket-client-2.14.jar",
+  "binarySha256": "eed0fb6f5ef5db17d087039f1e829cfe827363b2863265258a96f0ed323313b7",
+  "sourceUrl": "https://repo.maven.apache.org/maven2/com/neovisionaries/nv-websocket-client/2.14/nv-websocket-client-2.14-sources.jar",
+  "pomUrl": "https://repo.maven.apache.org/maven2/com/neovisionaries/nv-websocket-client/2.14/nv-websocket-client-2.14.pom",
+  "upstreamSourceUrl": "https://github.com/TakahikoKawasaki/nv-websocket-client/tree/nv-websocket-client-2.14",
+  "sourceArchiveUrl": "https://repo.maven.apache.org/maven2/com/neovisionaries/nv-websocket-client/2.14/nv-websocket-client-2.14-sources.jar",
+  "files": [
+    {
+      "path": "upstream/LICENSE",
+      "origin": "upstream original file",
+      "url": "https://raw.githubusercontent.com/TakahikoKawasaki/nv-websocket-client/nv-websocket-client-2.14/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  ]
+}

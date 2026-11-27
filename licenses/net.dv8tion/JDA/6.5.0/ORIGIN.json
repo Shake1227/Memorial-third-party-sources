@@ -1,0 +1,21 @@
+{
+  "coordinate": "net.dv8tion:JDA:6.5.0",
+  "group": "net.dv8tion",
+  "artifact": "JDA",
+  "version": "6.5.0",
+  "license": "Apache-2.0",
+  "binaryUrl": "https://repo.maven.apache.org/maven2/net/dv8tion/JDA/6.5.0/JDA-6.5.0.jar",
+  "binarySha256": "21b215f92c11c07a8f807f014430f9b3bc854b04c4bf3e7ffea5ea2744cc4b74",
+  "sourceUrl": "https://repo.maven.apache.org/maven2/net/dv8tion/JDA/6.5.0/JDA-6.5.0-sources.jar",
+  "pomUrl": "https://repo.maven.apache.org/maven2/net/dv8tion/JDA/6.5.0/JDA-6.5.0.pom",
+  "upstreamSourceUrl": "https://github.com/discord-jda/JDA/tree/v6.5.0",
+  "sourceArchiveUrl": "https://repo.maven.apache.org/maven2/net/dv8tion/JDA/6.5.0/JDA-6.5.0-sources.jar",
+  "files": [
+    {
+      "path": "upstream/LICENSE",
+      "origin": "upstream original file",
+      "url": "https://raw.githubusercontent.com/discord-jda/JDA/v6.5.0/LICENSE",
+      "sha256": "1bf4c1c1b9be5eeb8e777986c6873caff761dad3b20a14345918a57a11a2fb49"
+    }
+  ]
+}

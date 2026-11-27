@@ -1,0 +1,21 @@
+{
+  "coordinate": "com.mysql:mysql-connector-j:9.5.0",
+  "group": "com.mysql",
+  "artifact": "mysql-connector-j",
+  "version": "9.5.0",
+  "license": "GPL-2.0-only with Universal FOSS Exception 1.0; bundled notices in LICENSE",
+  "binaryUrl": "https://repo.maven.apache.org/maven2/com/mysql/mysql-connector-j/9.5.0/mysql-connector-j-9.5.0.jar",
+  "binarySha256": "f2ca3dfaf00d4aa311470db7ea3051962944ba0cb60005a2f75467549c39f425",
+  "sourceUrl": "https://repo.maven.apache.org/maven2/com/mysql/mysql-connector-j/9.5.0/mysql-connector-j-9.5.0-sources.jar",
+  "pomUrl": "https://repo.maven.apache.org/maven2/com/mysql/mysql-connector-j/9.5.0/mysql-connector-j-9.5.0.pom",
+  "upstreamSourceUrl": "https://github.com/mysql/mysql-connector-j/tree/9.5.0",
+  "sourceArchiveUrl": "https://repo.maven.apache.org/maven2/com/mysql/mysql-connector-j/9.5.0/mysql-connector-j-9.5.0-sources.jar",
+  "files": [
+    {
+      "path": "jar/LICENSE",
+      "origin": "binary JAR entry",
+      "entry": "LICENSE",
+      "sha256": "0cf12d0c125ae932577911b152798fda0a0257de6a92a45b23597b453794c861"
+    }
+  ]
+}

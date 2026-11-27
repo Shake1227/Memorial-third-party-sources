@@ -1,0 +1,27 @@
+{
+  "coordinate": "org.xerial:sqlite-jdbc:3.50.3.0",
+  "group": "org.xerial",
+  "artifact": "sqlite-jdbc",
+  "version": "3.50.3.0",
+  "license": "Apache-2.0; BSD-2-Clause; SQLite public domain",
+  "binaryUrl": "https://repo.maven.apache.org/maven2/org/xerial/sqlite-jdbc/3.50.3.0/sqlite-jdbc-3.50.3.0.jar",
+  "binarySha256": "a3f53a2aa15ae9425a9e793bbe9c8e5288febeb4b65ef5c1a4e80d4c2045cf08",
+  "sourceUrl": "https://repo.maven.apache.org/maven2/org/xerial/sqlite-jdbc/3.50.3.0/sqlite-jdbc-3.50.3.0-sources.jar",
+  "pomUrl": "https://repo.maven.apache.org/maven2/org/xerial/sqlite-jdbc/3.50.3.0/sqlite-jdbc-3.50.3.0.pom",
+  "upstreamSourceUrl": "https://github.com/xerial/sqlite-jdbc",
+  "sourceArchiveUrl": "https://repo.maven.apache.org/maven2/org/xerial/sqlite-jdbc/3.50.3.0/sqlite-jdbc-3.50.3.0-sources.jar",
+  "files": [
+    {
+      "path": "jar/META-INF/maven/org.xerial/sqlite-jdbc/LICENSE.zentus",
+      "origin": "binary JAR entry",
+      "entry": "META-INF/maven/org.xerial/sqlite-jdbc/LICENSE.zentus",
+      "sha256": "89167dab92289c7e5e2b65b044f0856b703d05e5d5e35c3548e73d9c7d2f5048"
+    },
+    {
+      "path": "jar/META-INF/maven/org.xerial/sqlite-jdbc/LICENSE",
+      "origin": "binary JAR entry",
+      "entry": "META-INF/maven/org.xerial/sqlite-jdbc/LICENSE",
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    }
+  ]
+}
