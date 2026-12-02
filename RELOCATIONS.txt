@@ -1,4 +1,4 @@
-Memorial 1.0.0: package relocation of the bundled libraries
+Memorial 1.1.0: package relocation of the bundled libraries
 
 Only package names are changed, including class names written as strings.
 Module descriptors, multi-release entries, Maven metadata and signature files of the libraries are left out.
